@@ -1,6 +1,6 @@
 import ToDoItem from "./ToDoItem"
 
-function ToDoList(todos, deleteToDo, toggleComplete, editToDo ) {
+function ToDoList({todos, deleteToDo, toggleComplete, editToDo}) {
   return (
     <div>
       {
